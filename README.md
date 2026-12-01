@@ -6,10 +6,10 @@ Sistema de procesamiento de transacciones en flujo (*Structured Streaming* con P
 
 | Integrante | Usuario GitHub | Contribución Principal |
 | :--- | :--- | :--- |
-| [Chávez Aguilera Josué] | `@Chavez-Josue` | Configuración de Spark, descarga de dataset, simulador y consolidación final |
-| [Cuellar Ponce Angel Fernando] | `@Angel232234` | Lectura streaming CSV (`readStream`) y clasificación de importe alto |
-| [Jacobo Galindo Saul] | `@Jacobo717` | Agregación por ventanas de 30s, detección de repetidos y checkpointing |
-| [Gonzalez Garcia Luis Donaldo] | `@luiss165` | Análisis teórico (`exactly-once` vs. socket), autoevaluación y Spark UI |
+| Chávez Aguilera Josué | `@Chavez-Josue` | Configuración de Spark, descarga de dataset, simulador y consolidación final |
+| Cuellar Ponce Angel Fernando | `@Angel232234` | Lectura streaming CSV (`readStream`) y clasificación de importe alto |
+| Jacobo Galindo Saul | `@Jacobo717` | Agregación por ventanas de 30s, detección de repetidos y checkpointing |
+| Gonzalez Garcia Luis Donaldo | `@luiss165` | Análisis teórico (`exactly-once` vs. socket), autoevaluación y Spark UI |
 
 ## Arquitectura del Flujo
 
